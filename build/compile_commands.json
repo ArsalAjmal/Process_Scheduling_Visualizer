@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/apple/Documents/operating_system/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/include -I/Users/apple/Documents/operating_system/src -isystem /usr/local/lib/QtCore.framework/Headers -iframework /usr/local/lib -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -isystem /usr/local/lib/QtWidgets.framework/Headers -std=gnu++17 -fPIC -o CMakeFiles/os_scheduler_simulator.dir/os_scheduler_simulator_autogen/mocs_compilation.cpp.o -c /Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/mocs_compilation.cpp",
+  "file": "/Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/os_scheduler_simulator.dir/os_scheduler_simulator_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/Users/apple/Documents/operating_system/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/include -I/Users/apple/Documents/operating_system/src -isystem /usr/local/lib/QtCore.framework/Headers -iframework /usr/local/lib -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -isystem /usr/local/lib/QtWidgets.framework/Headers -std=gnu++17 -fPIC -o CMakeFiles/os_scheduler_simulator.dir/src/main.cpp.o -c /Users/apple/Documents/operating_system/src/main.cpp",
+  "file": "/Users/apple/Documents/operating_system/src/main.cpp",
+  "output": "CMakeFiles/os_scheduler_simulator.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/apple/Documents/operating_system/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/include -I/Users/apple/Documents/operating_system/src -isystem /usr/local/lib/QtCore.framework/Headers -iframework /usr/local/lib -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -isystem /usr/local/lib/QtWidgets.framework/Headers -std=gnu++17 -fPIC -o CMakeFiles/os_scheduler_simulator.dir/src/mainwindow.cpp.o -c /Users/apple/Documents/operating_system/src/mainwindow.cpp",
+  "file": "/Users/apple/Documents/operating_system/src/mainwindow.cpp",
+  "output": "CMakeFiles/os_scheduler_simulator.dir/src/mainwindow.cpp.o"
+},
+{
+  "directory": "/Users/apple/Documents/operating_system/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/include -I/Users/apple/Documents/operating_system/src -isystem /usr/local/lib/QtCore.framework/Headers -iframework /usr/local/lib -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -isystem /usr/local/lib/QtWidgets.framework/Headers -std=gnu++17 -fPIC -o CMakeFiles/os_scheduler_simulator.dir/src/scheduler.cpp.o -c /Users/apple/Documents/operating_system/src/scheduler.cpp",
+  "file": "/Users/apple/Documents/operating_system/src/scheduler.cpp",
+  "output": "CMakeFiles/os_scheduler_simulator.dir/src/scheduler.cpp.o"
+},
+{
+  "directory": "/Users/apple/Documents/operating_system/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/Users/apple/Documents/operating_system/build/os_scheduler_simulator_autogen/include -I/Users/apple/Documents/operating_system/src -isystem /usr/local/lib/QtCore.framework/Headers -iframework /usr/local/lib -isystem /usr/local/share/qt/mkspecs/macx-clang -isystem /usr/local/lib/QtGui.framework/Headers -isystem /usr/local/lib/QtWidgets.framework/Headers -std=gnu++17 -fPIC -o CMakeFiles/os_scheduler_simulator.dir/src/logger.cpp.o -c /Users/apple/Documents/operating_system/src/logger.cpp",
+  "file": "/Users/apple/Documents/operating_system/src/logger.cpp",
+  "output": "CMakeFiles/os_scheduler_simulator.dir/src/logger.cpp.o"
+}
+]

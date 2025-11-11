@@ -1,0 +1,5 @@
+/Users/apple/Documents/operating_system/build/CMakeFiles/os_scheduler_simulator.dir
+/Users/apple/Documents/operating_system/build/CMakeFiles/edit_cache.dir
+/Users/apple/Documents/operating_system/build/CMakeFiles/rebuild_cache.dir
+/Users/apple/Documents/operating_system/build/CMakeFiles/os_scheduler_simulator_autogen_timestamp_deps.dir
+/Users/apple/Documents/operating_system/build/CMakeFiles/os_scheduler_simulator_autogen.dir

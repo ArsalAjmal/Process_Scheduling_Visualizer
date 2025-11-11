@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_os_scheduler_simulator_FILE /Users/apple/Documents/operating_system/build/bin/os_scheduler_simulator)
+set(__QT_DEPLOY_TARGET_os_scheduler_simulator_TYPE EXECUTABLE)
